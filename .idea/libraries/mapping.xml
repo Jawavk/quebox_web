@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="mapping">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/src/views/mapping.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
